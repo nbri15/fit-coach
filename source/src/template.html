@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-gt="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fit coach</title>
+<meta name="claude:search" content="A personal strength training coach for the phone. It suggests today's gym workout, shows weights and reps based on your last session, logs sets with a rest timer, and charts progress, recovery and body measurements. Dark mode gym tracker and workout planner.">
+<meta name="theme-color" content="#0d1218">
+<!--PWA_HEAD-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*STYLE*/
+</style>
+</head>
+<body>
+<header class="top"><h1>Fit coach</h1><label class="gymsel" for="gym">Gym <select id="gym"></select></label></header>
+<main id="app"></main>
+<div class="timer" id="timer" role="timer"><div class="in"><div class="t" id="tt"></div><button id="tm" type="button">&minus;15s</button><button id="tp" type="button">+15s</button><button id="tx" type="button">Skip</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+<nav aria-label="Sections">
+<button type="button" data-v="home">Home</button><button type="button" data-v="train">Train</button><button type="button" data-v="history">History</button><button type="button" data-v="progress">Progress</button><button type="button" data-v="more">More</button>
+</nav>
+<!--PWA_FLAG-->
+<script>
+/*DATA*/
+/*ENGINE*/
+(function(){
+/*UI*/
+})();
+</script>
+</body>
+</html>
